@@ -1,3 +1,4 @@
-## hello git
+## Hello from my git code
 
-## Learning git from a youtube tutorial
+- This is a feature from dev-jsm
+- Learning git from a youtube tutorial
