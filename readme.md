@@ -1,3 +1,4 @@
-## hello git
+## Welcome to git
 
-## Learning git from a youtube tutorial
+- This is a feature from dev-emini
+- Learning git from a youtube tutorial
